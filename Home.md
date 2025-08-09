@@ -30,6 +30,10 @@ This repository provides a complete 4-phase workflow to build MVPs using AI codi
 
 ## 📚 Table of Contents
 
+### Getting Started
+- [🚀 Quick Start](#quick-start) - Complete workflow in 60 seconds
+- [✅ Prerequisites](#prerequisites) - What you need before starting
+
 ### Core Documentation  
 - [📋 Templates](Templates) - PRD, Tech Design, and MVP Code templates
 - [🔄 Workflow](Workflow) - Step-by-step process from idea to MVP
@@ -39,6 +43,7 @@ This repository provides a complete 4-phase workflow to build MVPs using AI codi
 ### Advanced Topics
 - [⭐ Best Practices](Best-Practices) - Optimization strategies and patterns
 - [🔧 Troubleshooting & FAQ](Troubleshooting-&-FAQ) - Common issues and solutions
+- [🚀 Roadmap](Roadmap) - Future features and improvements
 
 ### Community
 - [🤝 Contributing](Contributing) - How to contribute to this project
@@ -450,6 +455,5 @@ We want to hear about your experience! Please:
 ---
 
 *Last updated: August 2025*  
-*Next review: September 2025*
 
 **Ready to build your MVP? Start with [Quick Start](#quick-start) or dive into [Templates](Templates) for detailed guidance.**
