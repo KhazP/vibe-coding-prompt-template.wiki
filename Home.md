@@ -158,7 +158,7 @@ Launch your chosen AI coding assistant and start building!
 ## 🤖 Workflow Using LLMs and AI IDEs
 
 ### Phase 1: Planning & Research
-**Tools:** Claude 3.5 Sonnet, ChatGPT-4, Gemini 2.5 Pro  
+**Tools:** Claude 4 Sonnet, ChatGPT-5, Gemini 2.5 Pro  
 **Process:**
 1. Use research prompts to validate idea
 2. Generate competitive analysis
