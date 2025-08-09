@@ -41,7 +41,7 @@ This repository provides a complete 4-phase workflow to build MVPs using AI codi
 - [📖 Examples & Case Studies](Examples-&-Case-Studies) - Real-world success stories
 
 ### Advanced Topics
-- [⭐ Best Practices](Best-Practices) - Optimization strategies and patterns
+- [⭐ Best Practices](https://github.com/KhazP/vibe-coding-prompt-template/wiki#-best-practices) - Optimization strategies and patterns
 - [🔧 Troubleshooting & FAQ](Troubleshooting-&-FAQ) - Common issues and solutions
 - [🚀 Roadmap](Roadmap) - Future features and improvements
 
