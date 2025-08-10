@@ -61,7 +61,7 @@ Based on documented usage:
 ## Documentation Structure
 
 - **[Part I: Deep Research](Part-I-Deep-Research)** - Market validation and technical analysis
-- **[Part II: PRD Creation](Part-II-PRD-Creation)** - Product requirements definition
+- **[Part II: PRD Creation](Part-II:-PRD-Creation)** - Product requirements definition
 - **[Part III: Technical Design](Part-III-Technical-Design)** - Architecture planning
 - **[Part IV: AI Agent Instructions](Part-IV-AI-Agent-Instructions)** - Coding instruction generation
 - **[AI Tools Guide](AI-Tools-Guide)** - Comprehensive tool comparison
