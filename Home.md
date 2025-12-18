@@ -1,7 +1,6 @@
 # Vibe-Coding Workflow Wiki
 
 ## Overview
-
 The Vibe-Coding Workflow is a systematic 4-part process for transforming app ideas into working MVPs using AI assistance. This workflow leverages the latest AI models and coding agents available in 2025 to accelerate development from concept to deployment.
 
 ## Workflow Stages
@@ -11,7 +10,7 @@ The Vibe-Coding Workflow is a systematic 4-part process for transforming app ide
 | **Part I: Deep Research** | Validate market opportunity and technical feasibility | 20-30 minutes | Research findings document |
 | **Part II: PRD Creation** | Define product requirements and scope | 15-20 minutes | Product Requirements Document |
 | **Part III: Technical Design** | Plan architecture and tech stack | 15-20 minutes | Technical Design Document |
-| **Part IV: AI Agent Instructions** | Generate coding instructions for AI agents | 5-10 minutes | NOTES.md + tool configs |
+| **Part IV: AI Agent Instructions** | Generate coding instructions for AI agents | 5-10 minutes | AGENTS.md (formerly NOTES.md) + tool configs |
 | **Build Phase** | AI agent builds the MVP | 1-3 hours | Working application |
 
 ## User Levels Supported
@@ -39,7 +38,7 @@ The workflow adapts to three user experience levels:
 - AI coding agent or IDE (Cursor, Claude Code, Windsurf, etc.)
 
 ### Optional
-- Node.js 18+ (for terminal-based agents)
+- Node.js 22+ (for terminal-based agents)
 - GitHub account (for version control)
 - Basic understanding of web development concepts
 
@@ -52,18 +51,18 @@ Based on documented usage:
 
 ## Getting Started
 
-1. Choose your AI platform and coding agent
-2. Start with [Part I: Deep Research](Part-I-Deep-Research)
-3. Follow each part sequentially
-4. Use generated files to guide your AI agent
-5. Build and deploy your MVP
+1. Choose your AI platform and coding agent.
+2. Start with **Part I: Deep Research** (`part1-deepresearch.md`).
+3. Follow each part sequentially (`part2-prd-mvp.md`, `part3-tech-design-mvp.md`, `part4-notes-for-agent.md`).
+4. Use generated files (research, PRD, Tech Design, NOTES/AGENTS + configs) to guide your AI agent.
+5. Build and deploy your MVP.
 
 ## Documentation Structure
 
-- **[Part I: Deep Research](Part-I-Deep-Research)** - Market validation and technical analysis
-- **[Part II: PRD Creation](Part-II-PRD-Creation)** - Product requirements definition
-- **[Part III: Technical Design](Part-III-Technical-Design)** - Architecture planning
-- **[Part IV: AI Agent Instructions](Part-IV-AI-Agent-Instructions)** - Coding instruction generation
-- **[AI Tools Guide](AI-Tools-Guide)** - Comprehensive tool comparison
-- **[Quick Start Guide](Quick-Start-Guide)** - Step-by-step implementation
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **Part I: Deep Research** - Market validation and technical analysis
+- **Part II: PRD Creation** - Product requirements definition
+- **Part III: Technical Design** - Architecture planning
+- **Part IV: AI Agent Instructions** - Coding instruction generation (AGENTS.md + tool configs)
+- **AI Tools Guide** - Comprehensive tool comparison
+- **Quick Start Guide** - Step-by-step implementation
+- **Troubleshooting** - Common issues and solutions
